@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Projeto CSS</title>
+
+<style>
+
+/* Seletor Universal */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Seletor de Tag */
+body {
+    background-color: #111;
+    font-family: Arial;
+    color: white;
+}
+
+/* Seletor de ID */
+#titulo {
+    text-align: center;
+    font-size: 40px;
+    color: yellow;
+    margin: 20px;
+}
+
+/* Seletor de Classe */
+.caixa {
+    background-color: #222;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Seletor Descendente */
+.caixa p {
+    color: #ccc;
+}
+
+/* Classe extra */
+.destaque {
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="titulo">Meu Projeto CSS</h1>
+
+<div class="caixa">
+    <h2 class="destaque">Exemplo 1</h2>
+    <p>Este é um parágrafo dentro de uma caixa estilizada usando CSS interno.</p>
+</div>
+
+<div class="caixa">
+    <h2 class="destaque">Exemplo 2</h2>
+    <p>Aqui estamos utilizando diferentes seletores como classe, id e descendente.</p>
+</div>
+
+<div class="caixa">
+    <h2 class="destaque">Exemplo 3</h2>
+    <p>O CSS ajuda a deixar o site bonito e organizado.</p>
+</div>
+
+</body>
+</html>
